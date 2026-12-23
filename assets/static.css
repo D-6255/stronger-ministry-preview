@@ -1,0 +1,16 @@
+/* All destinations, galleries and email actions also work without JavaScript. */
+.pager,.thumbnails,.chapter-toggle,.menu-toggle,.hero .scene:not(.is-current),.video-thumbnail{display:none}
+.gallery-stack,.chapter .gallery-stack,#the-recovery .gallery-stack,#the-call .gallery-stack{display:grid;grid-template-columns:1fr 1fr;aspect-ratio:auto;gap:.6rem;background:transparent}
+.gallery-image{display:block;position:relative;opacity:1;pointer-events:auto;aspect-ratio:1.25;overflow:hidden}
+.gallery-image:first-child{grid-column:1/-1}
+.chapter .photo-set{position:relative;top:0}
+.site-header{position:absolute;background:var(--ink)}
+#chapter-links{position:static;display:flex;flex-wrap:wrap;padding:0}
+.chapter-nav{position:relative;top:0}
+@media(max-width:64rem){
+  .site-header{position:relative}
+  .nav-inner{height:auto;display:grid;grid-template-columns:1fr auto;padding-block:1rem}
+  .main-nav{grid-column:1/-1;grid-row:2;display:flex;flex-wrap:wrap;gap:.4rem 1rem;position:static;visibility:visible;opacity:1;transform:none;padding:0;box-shadow:none;background:none}
+  .main-nav>a{font:500 .93rem var(--sans);padding-block:.5rem;border:0}
+  .nav-social{display:none}
+}
