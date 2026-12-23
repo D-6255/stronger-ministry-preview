@@ -16,13 +16,16 @@
   const dialog = $('#viewer')
   const shortCount = i => String(i).padStart(2,'0')
 
-  // Links also work when Noah opens dist/index.html directly before publishing.
+  // A file: preview has no web root. Resolve its resources against dist/ on disk.
   if(localFile){
     const root=new URL('../', document.currentScript.src)
-    const basePath=document.documentElement.dataset.basePath
-    $$('a[href^="'+basePath+'"]').forEach(a=>{
-      const [path,hash]=a.getAttribute('href').slice(basePath.length).split('#')
-      a.href=new URL(path+'index.html'+(hash?'#'+hash:''),root)
+    const local=path=>new URL(path.slice(1),root).href
+    $$('a[href^="/"],link[href^="/"]').forEach(el=>{
+      el.href=local(el.getAttribute('href').replace(/\/(?=#|$)/,'/index.html'))
+    })
+    $$('img[src^="/assets/"]').forEach(img=>{
+      if(img.srcset)img.srcset=img.srcset.replaceAll('/assets/',local('/assets/'))
+      img.src=local(img.getAttribute('src'))
     })
   }
 

@@ -1,7 +1,7 @@
 /* Stronger Ministry */
-@font-face{font-family:Inter;src:url(fonts/inter.woff2) format('woff2');font-weight:100 900;font-display:swap}
-@font-face{font-family:Fraunces;src:url(fonts/fraunces.woff2) format('woff2');font-weight:400;font-display:swap}
-@font-face{font-family:Fraunces;src:url(fonts/fraunces-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
+@font-face{font-family:Inter;src:url(/assets/fonts/inter.woff2) format('woff2');font-weight:100 900;font-display:swap}
+@font-face{font-family:Fraunces;src:url(/assets/fonts/fraunces.woff2) format('woff2');font-weight:400;font-display:swap}
+@font-face{font-family:Fraunces;src:url(/assets/fonts/fraunces-italic.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
 :root {
   --ink:#121c23;
   --quiet:#4c5457;
@@ -693,7 +693,7 @@ cite{font-size:.82rem;letter-spacing:.115em;color:var(--rust);margin-top:1.45rem
   @page{margin:16mm}
   *,*::before,*::after{animation:none!important;transition:none!important;box-shadow:none!important}
   :root{--pad:1.6rem;--edge:0rem}
-  body::before{content:"";display:block;width:15rem;aspect-ratio:1320/308;margin-bottom:2rem;background:url(stronger-ministry.png) center/contain no-repeat;print-color-adjust:exact}
+  body::before{content:"";display:block;width:15rem;aspect-ratio:1320/308;margin-bottom:2rem;background:url(/assets/stronger-ministry.png) center/contain no-repeat;print-color-adjust:exact}
   .site-header,.pager,.zoom,.actions,.site-footer,.scroll-cue,.chapter-nav,.hero-bottom,.backdrop,.contact-form,.booking-form,.thumbnails,.listen-link,.socials,.film-caption,.skip-link{display:none}
   .dark,body,.dark em,.dark .eyebrow,.story-end cite,.dark .copy>p:not(.eyebrow){background:white;color:var(--ink)}
   .hero,.masthead,.page-book .masthead,.support,.story-end,.invitation{min-height:0;padding:0;display:block}
