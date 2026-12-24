@@ -238,6 +238,7 @@ input::placeholder,textarea::placeholder{color:#717374}
 .gallery-image [data-photo=stage]{object-position:50% 25%}
 .gallery-image [data-photo=group]{object-position:50% 60%}
 .gallery-image [data-photo=wheelchair]{object-position:50% 3%}
+.gallery-image [data-photo="call-wheelchair"]{object-position:50% 60%}
 .gallery-image [data-photo=treatment]{object-position:69% 15%}
 .gallery-image [data-photo=bedside]{object-position:center 10%}
 .gallery-image [data-photo=prayer]{object-position:center 26%}
