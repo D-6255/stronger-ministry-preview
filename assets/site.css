@@ -719,3 +719,39 @@ cite{font-size:.82rem;letter-spacing:.115em;color:var(--rust);margin-top:1.45rem
   .footer-contact .inline-email{color:var(--ink)}
 }
 
+/* Homepage carousel: give each slide a dedicated, unobscured photo area. */
+.page-home .hero[data-gallery] .backdrop:after{display:none}
+.page-home .hero[data-gallery] .scene:after{display:none}
+.page-home .hero[data-gallery] .scene img{
+  width:50%;
+  height:calc(100% - 13rem);
+  top:5.5rem;
+  right:var(--edge);
+  bottom:7.5rem;
+  left:auto;
+  max-width:none;
+  object-fit:contain;
+  object-position:center;
+  filter:none;
+  transform:none;
+}
+.page-home .hero[data-gallery] .hero-content{width:46%;max-width:46%;margin-left:var(--edge)}
+.page-home .hero[data-gallery] .display{font-size:clamp(3.1rem,5.1vw,5rem);line-height:1.03}
+
+@media(max-width:53.125rem){
+  .page-home .hero[data-gallery]{padding:clamp(17rem,42svh,23rem) 0 1.35rem}
+  .page-home .hero[data-gallery] .backdrop{height:clamp(16rem,42svh,23rem)}
+  .page-home .hero[data-gallery] .scene img{
+    width:calc(100% - 2 * var(--edge));
+    height:100%;
+    top:0;
+    right:var(--edge);
+    bottom:auto;
+    left:var(--edge);
+    object-fit:contain;
+    object-position:center;
+  }
+  .page-home .hero[data-gallery] .hero-content{width:auto;max-width:none;margin-left:var(--edge);margin-right:var(--edge)}
+  .page-home .hero[data-gallery] .display{font-size:clamp(2.5rem,12.85vw,4rem)}
+}
+
