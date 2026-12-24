@@ -735,6 +735,7 @@ cite{font-size:.82rem;letter-spacing:.115em;color:var(--rust);margin-top:1.45rem
   transition:none;
 }
 .page-home .hero[data-gallery] .scene-home-wreck img{object-position:50% 45%}
+.page-home .hero[data-gallery] .scene-home-wreck:after{background:none}
 .page-home .hero[data-gallery] .scene-home-hospital img{object-position:50% 60%}
 .page-home .hero[data-gallery] .scene-home-speaking img{object-position:54% 35%}
 .page-home .hero[data-gallery] .scene-home-collage img{object-position:50% 50%}
