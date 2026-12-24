@@ -734,6 +734,8 @@ cite{font-size:.82rem;letter-spacing:.115em;color:var(--rust);margin-top:1.45rem
   object-position:center;
   filter:none;
   transform:none;
+  -webkit-mask-image:radial-gradient(ellipse 88% 88% at center,#000 58%,transparent 100%);
+  mask-image:radial-gradient(ellipse 88% 88% at center,#000 58%,transparent 100%);
 }
 .page-home .hero[data-gallery] .hero-content{width:46%;max-width:46%;margin-left:var(--edge)}
 .page-home .hero[data-gallery] .display{font-size:clamp(3.1rem,5.1vw,5rem);line-height:1.03}
