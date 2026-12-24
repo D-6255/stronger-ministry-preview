@@ -721,7 +721,13 @@ cite{font-size:.82rem;letter-spacing:.115em;color:var(--rust);margin-top:1.45rem
 
 /* Homepage carousel: give each slide a dedicated, unobscured photo area. */
 .page-home .hero[data-gallery] .backdrop:after{display:none}
-.page-home .hero[data-gallery] .scene:after{display:none}
+.page-home .hero[data-gallery] .scene:after{
+  display:block;
+  inset:5.5rem var(--edge) 7.5rem auto;
+  width:50%;
+  background:transparent;
+  box-shadow:inset 0 0 3.25rem 2.2rem var(--base);
+}
 .page-home .hero[data-gallery] .scene img{
   width:50%;
   height:calc(100% - 13rem);
@@ -734,8 +740,6 @@ cite{font-size:.82rem;letter-spacing:.115em;color:var(--rust);margin-top:1.45rem
   object-position:center;
   filter:none;
   transform:none;
-  -webkit-mask-image:radial-gradient(ellipse 88% 88% at center,#000 58%,transparent 100%);
-  mask-image:radial-gradient(ellipse 88% 88% at center,#000 58%,transparent 100%);
 }
 .page-home .hero[data-gallery] .hero-content{width:46%;max-width:46%;margin-left:var(--edge)}
 .page-home .hero[data-gallery] .display{font-size:clamp(3.1rem,5.1vw,5rem);line-height:1.03}
@@ -752,6 +756,11 @@ cite{font-size:.82rem;letter-spacing:.115em;color:var(--rust);margin-top:1.45rem
     left:var(--edge);
     object-fit:contain;
     object-position:center;
+  }
+  .page-home .hero[data-gallery] .scene:after{
+    inset:0 var(--edge);
+    width:auto;
+    box-shadow:inset 0 0 2.5rem 1.6rem var(--base);
   }
   .page-home .hero[data-gallery] .hero-content{width:auto;max-width:none;margin-left:var(--edge);margin-right:var(--edge)}
   .page-home .hero[data-gallery] .display{font-size:clamp(2.5rem,12.85vw,4rem)}
