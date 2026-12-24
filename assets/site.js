@@ -229,9 +229,10 @@
         if(e.target.closest('[data-zoom]'))slides[index].focus({preventScroll:true})
       }
     })
+    const orderedHomeSlides=document.body.classList.contains('page-home')&&gallery.classList.contains('hero')
     if(slides.length>1)window.setInterval(()=>{
       if(document.hidden||dialog?.open||gallery.matches(':hover')||gallery.contains(document.activeElement))return
-      const next=(index+1+Math.floor(Math.random()*(slides.length-1)))%slides.length
+      const next=orderedHomeSlides?(index+1)%slides.length:(index+1+Math.floor(Math.random()*(slides.length-1)))%slides.length
       select(next)
     },3500)
     if(dialog?.showModal)slides.forEach((slide,i)=>{
