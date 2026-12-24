@@ -748,10 +748,12 @@ cite{font-size:.82rem;letter-spacing:.115em;color:var(--rust);margin-top:1.45rem
 @media(max-width:53.125rem){
   .page-home .hero[data-gallery]{
     min-height:max(44rem,97svh);
-    padding:calc(clamp(12rem,58vw,22rem) + 1.25rem) 0 1.35rem;
+    padding:calc(var(--header) + clamp(13rem,58vw,28rem) + 1.25rem) 0 1.35rem;
   }
   .page-home .hero[data-gallery] .backdrop{
-    height:clamp(12rem,58vw,22rem);
+    top:var(--header);
+    bottom:auto;
+    height:clamp(13rem,58vw,28rem);
   }
   .page-home .hero[data-gallery] .backdrop:after,
   .page-home .hero[data-gallery] .scene:after{display:none}
