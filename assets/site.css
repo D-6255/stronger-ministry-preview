@@ -771,3 +771,5 @@ cite{font-size:.82rem;letter-spacing:.115em;color:var(--rust);margin-top:1.45rem
     object-position:center;
   }
 }
+
+.page-story .masthead .scene-wheelchair img{object-position:50% 35%}
