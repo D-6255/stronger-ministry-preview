@@ -120,6 +120,10 @@ em{font-weight:400;color:var(--rust)}
 .scene-wheelchair img{width:68%;right:0;object-position:50% 27%}
 .scene-pulpit img{width:80%;right:-10%;object-position:50% 42%;filter:saturate(.68)}
 .scene-portrait img{width:76%;right:-9%;object-position:50% 30%}
+.hero .scene-home-wreck img{width:118%;left:6.2%;max-width:none;object-position:52% 45%;filter:saturate(.86)}
+.hero .scene-home-hospital img{width:55%;right:4%;object-position:50% 25%}
+.hero .scene-home-speaking img{width:86%;right:-3%;object-position:54% 30%}
+.hero .scene-home-collage img{width:100%;right:0;object-position:50% 50%}
 .scene:after,.backdrop:after{content:"";pointer-events:none}
 .scene:after{background:linear-gradient(to right,#0b1219 0%,#0b131af2 28%,#0b131a99 53%,transparent 75%)}
 .scene-stage:after{background:linear-gradient(90deg,#0b131b 6.5%,#0b131bd4 26%,#0b131b87 48%,#0b131b14 68%,transparent 85%)}
@@ -478,6 +482,10 @@ cite{font-size:.82rem;letter-spacing:.115em;color:var(--rust);margin-top:1.45rem
   .hero .scene-wheelchair img,.page-story .scene-wheelchair img{object-position:50% 0;top:2.75rem}
   .hero .scene-pulpit img,.page-book .scene-pulpit img{object-position:45% 64%;top:-1.25rem}
   .hero .scene-portrait img{object-position:61% 10%}
+  .hero .scene-home-wreck img{object-position:52% 45%}
+  .hero .scene-home-hospital img{object-position:50% 22%}
+  .hero .scene-home-speaking img{object-position:54% 30%}
+  .hero .scene-home-collage img{object-position:50% 50%}
   .hero .backdrop .scene:after,.masthead .backdrop .scene:after{background:linear-gradient(0deg,var(--base) 0%,#0e161bf2 7%,#0e161bb3 31%,transparent 57%)}
   .hero .backdrop:after,.masthead .backdrop:after{background:linear-gradient(to bottom,#0b131bfa,#0b131baa 12%,transparent 29%)}
   .eyebrow{font-size:.78rem;gap:.7rem;letter-spacing:.125em;margin-bottom:1rem}
