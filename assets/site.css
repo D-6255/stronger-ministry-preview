@@ -120,12 +120,13 @@ em{font-weight:400;color:var(--rust)}
 .scene-wheelchair img{width:68%;right:0;object-position:50% 27%}
 .scene-pulpit img{width:80%;right:-10%;object-position:50% 42%;filter:saturate(.68)}
 .scene-portrait img{width:76%;right:-9%;object-position:50% 30%}
-.hero .scene-home-wreck img{width:100%;left:0;max-width:none;object-fit:contain;object-position:50% 45%;filter:saturate(.86)}
+.hero .scene-home-wreck img{width:64%;height:92%;left:36%;top:4%;max-width:none;object-fit:contain;object-position:center;filter:brightness(1.16) saturate(.9)}
 .hero .scene-home-hospital img{width:55%;right:4%;object-position:50% 25%}
 .hero .scene-home-speaking img{width:86%;right:-3%;object-position:54% 30%}
 .hero .scene-home-collage img{width:100%;right:0;object-position:50% 50%}
 .scene:after,.backdrop:after{content:"";pointer-events:none}
 .scene:after{background:linear-gradient(to right,#0b1219 0%,#0b131af2 28%,#0b131a99 53%,transparent 75%)}
+.hero .scene-home-wreck:after{background:linear-gradient(90deg,#0b131b 0%,#0b131be6 26%,#0b131b66 48%,transparent 66%)}
 .scene-stage:after{background:linear-gradient(90deg,#0b131b 6.5%,#0b131bd4 26%,#0b131b87 48%,#0b131b14 68%,transparent 85%)}
 .backdrop:after{
   background:linear-gradient(180deg,#080e16aa,transparent 26%,transparent 64%,#080f17b8 100%),radial-gradient(ellipse 45% 95% at 93% 0%,#eb985423,transparent)
@@ -482,7 +483,7 @@ cite{font-size:.82rem;letter-spacing:.115em;color:var(--rust);margin-top:1.45rem
   .hero .scene-wheelchair img,.page-story .scene-wheelchair img{object-position:50% 0;top:2.75rem}
   .hero .scene-pulpit img,.page-book .scene-pulpit img{object-position:45% 64%;top:-1.25rem}
   .hero .scene-portrait img{object-position:61% 10%}
-  .hero .scene-home-wreck img{object-fit:contain;object-position:50% 50%}
+  .hero .scene-home-wreck img{width:100%;height:100%;left:0;right:0;top:0;object-fit:contain;object-position:50% 50%}
   .hero .scene-home-hospital img{object-position:50% 22%}
   .hero .scene-home-speaking img{object-position:54% 30%}
   .hero .scene-home-collage img{object-position:50% 50%}
