@@ -120,13 +120,12 @@ em{font-weight:400;color:var(--rust)}
 .scene-wheelchair img{width:68%;right:0;object-position:50% 27%}
 .scene-pulpit img{width:80%;right:-10%;object-position:50% 42%;filter:saturate(.68)}
 .scene-portrait img{width:76%;right:-9%;object-position:50% 30%}
-.hero .scene-home-wreck img{width:47%;height:92%;left:auto;right:0;top:4%;max-width:none;object-fit:contain;object-position:right center;filter:brightness(1.16) saturate(.9)}
+.hero .scene-home-wreck img{width:118%;left:6.2%;max-width:none;object-position:52% 45%;filter:saturate(.86)}
 .hero .scene-home-hospital img{width:55%;right:4%;object-position:50% 25%}
 .hero .scene-home-speaking img{width:86%;right:-3%;object-position:54% 30%}
 .hero .scene-home-collage img{width:100%;right:0;object-position:50% 50%}
 .scene:after,.backdrop:after{content:"";pointer-events:none}
 .scene:after{background:linear-gradient(to right,#0b1219 0%,#0b131af2 28%,#0b131a99 53%,transparent 75%)}
-.hero .scene-home-wreck:after{background:linear-gradient(90deg,#0b131b 0%,#0b131be6 22%,#0b131b66 42%,transparent 50%)}
 .scene-stage:after{background:linear-gradient(90deg,#0b131b 6.5%,#0b131bd4 26%,#0b131b87 48%,#0b131b14 68%,transparent 85%)}
 .backdrop:after{
   background:linear-gradient(180deg,#080e16aa,transparent 26%,transparent 64%,#080f17b8 100%),radial-gradient(ellipse 45% 95% at 93% 0%,#eb985423,transparent)
@@ -483,7 +482,7 @@ cite{font-size:.82rem;letter-spacing:.115em;color:var(--rust);margin-top:1.45rem
   .hero .scene-wheelchair img,.page-story .scene-wheelchair img{object-position:50% 0;top:2.75rem}
   .hero .scene-pulpit img,.page-book .scene-pulpit img{object-position:45% 64%;top:-1.25rem}
   .hero .scene-portrait img{object-position:61% 10%}
-  .hero .scene-home-wreck img{width:100%;height:100%;left:0;right:0;top:0;object-fit:contain;object-position:50% 50%}
+  .hero .scene-home-wreck img{object-position:52% 45%}
   .hero .scene-home-hospital img{object-position:50% 22%}
   .hero .scene-home-speaking img{object-position:54% 30%}
   .hero .scene-home-collage img{object-position:50% 50%}
@@ -718,51 +717,3 @@ cite{font-size:.82rem;letter-spacing:.115em;color:var(--rust);margin-top:1.45rem
   .footer-brand,.footer-links,.footer-bottom,.footer-contact h2{display:none}
   .footer-contact .inline-email{color:var(--ink)}
 }
-
-/* Homepage carousel: give each slide a dedicated, unobscured photo area. */
-.page-home .hero[data-gallery] .backdrop:after{display:none}
-.page-home .hero[data-gallery] .scene:after{
-  display:block;
-  inset:5.5rem var(--edge) 7.5rem auto;
-  width:50%;
-  background:transparent;
-  box-shadow:inset 0 0 3.25rem 2.2rem var(--base);
-}
-.page-home .hero[data-gallery] .scene img{
-  width:50%;
-  height:calc(100% - 13rem);
-  top:5.5rem;
-  right:var(--edge);
-  bottom:7.5rem;
-  left:auto;
-  max-width:none;
-  object-fit:contain;
-  object-position:center;
-  filter:none;
-  transform:none;
-}
-.page-home .hero[data-gallery] .hero-content{width:46%;max-width:46%;margin-left:var(--edge)}
-.page-home .hero[data-gallery] .display{font-size:clamp(3.1rem,5.1vw,5rem);line-height:1.03}
-
-@media(max-width:53.125rem){
-  .page-home .hero[data-gallery]{padding:clamp(17rem,42svh,23rem) 0 1.35rem}
-  .page-home .hero[data-gallery] .backdrop{height:clamp(16rem,42svh,23rem)}
-  .page-home .hero[data-gallery] .scene img{
-    width:calc(100% - 2 * var(--edge));
-    height:100%;
-    top:0;
-    right:var(--edge);
-    bottom:auto;
-    left:var(--edge);
-    object-fit:contain;
-    object-position:center;
-  }
-  .page-home .hero[data-gallery] .scene:after{
-    inset:0 var(--edge);
-    width:auto;
-    box-shadow:inset 0 0 2.5rem 1.6rem var(--base);
-  }
-  .page-home .hero[data-gallery] .hero-content{width:auto;max-width:none;margin-left:var(--edge);margin-right:var(--edge)}
-  .page-home .hero[data-gallery] .display{font-size:clamp(2.5rem,12.85vw,4rem)}
-}
-
