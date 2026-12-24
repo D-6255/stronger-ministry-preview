@@ -719,6 +719,7 @@ cite{font-size:.82rem;letter-spacing:.115em;color:var(--rust);margin-top:1.45rem
 }
 
 /* Fill the homepage slideshow frame with every photo. */
+.page-home .hero[data-gallery] .scene:after{background:none}
 .page-home .hero[data-gallery] .scene-home-wreck img,
 .page-home .hero[data-gallery] .scene-home-hospital img,
 .page-home .hero[data-gallery] .scene-home-speaking img,
@@ -735,7 +736,11 @@ cite{font-size:.82rem;letter-spacing:.115em;color:var(--rust);margin-top:1.45rem
   transition:none;
 }
 .page-home .hero[data-gallery] .scene-home-wreck img{object-position:50% 45%}
-.page-home .hero[data-gallery] .scene-home-wreck:after{background:none}
 .page-home .hero[data-gallery] .scene-home-hospital img{object-position:center}
 .page-home .hero[data-gallery] .scene-home-speaking img{object-position:54% 35%}
 .page-home .hero[data-gallery] .scene-home-collage img{object-position:50% 50%}
+.page-home .hero[data-gallery] .hero-content>.eyebrow,
+.page-home .hero[data-gallery] .hero-content>.display,
+.page-home .hero[data-gallery] .hero-content>.subtitle{
+  text-shadow:0 2px 14px #000,0 0 34px #000c;
+}
