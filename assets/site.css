@@ -819,9 +819,27 @@ cite{font-size:.82rem;letter-spacing:.115em;color:var(--rust);margin-top:1.45rem
     bottom:auto;
     left:0;
     max-width:none;
-    transform:none;
+    transform:scale(1.08);
     object-fit:contain;
-    object-position:center;
+    object-position:center 20%;
+  }
+  .page-home .hero[data-gallery] .hero-content .display{
+    font-size:clamp(2.15rem,10.5vw,3.15rem);
+    line-height:1.02;
+  }
+  .page-home .hero[data-gallery] .hero-content .subtitle{
+    font-size:clamp(.96rem,3.2vw,1.08rem);
+    margin-top:.85rem;
+  }
+  .page-home .hero[data-gallery] .hero-content .actions{
+    gap:.6rem;
+    margin-top:1.2rem;
+  }
+  .page-home .hero[data-gallery] .hero-content .actions .btn{
+    min-height:2.75rem;
+    padding:.65rem .7rem;
+    gap:.35rem;
+    font-size:.81rem;
   }
   .page-home .hero[data-gallery] .hero-bottom{
     position:absolute;
