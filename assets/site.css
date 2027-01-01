@@ -793,10 +793,10 @@ cite{font-size:.82rem;letter-spacing:.115em;color:var(--rust);margin-top:1.45rem
     left:0;
     transform:none;
     object-fit:contain;
-    object-position:center 20%;
+    object-position:center 28%;
   }
   .page-home .hero[data-gallery] .scene-home-wreck img{transform:scale(1.2)}
-  .page-home .hero[data-gallery] .scene-home-hospital img{transform:translateX(-2%) scale(1.18);object-position:58% 20%}
+  .page-home .hero[data-gallery] .scene-home-hospital img{transform:translateX(-2%) scale(1.18);object-position:58% 28%}
   .page-home .hero[data-gallery] .scene-home-collage img{transform:scale(1.12)}
   .page-home .hero[data-gallery] .scene-home-wreck:before,
   .page-home .hero[data-gallery] .scene-home-hospital:before,
@@ -824,7 +824,7 @@ cite{font-size:.82rem;letter-spacing:.115em;color:var(--rust);margin-top:1.45rem
     max-width:none;
     transform:translateX(-2%) scale(1.12);
     object-fit:contain;
-    object-position:58% 20%;
+    object-position:58% 28%;
   }
   .page-home .hero[data-gallery] .hero-content .display{
     font-size:clamp(2.15rem,10.5vw,3.15rem);
