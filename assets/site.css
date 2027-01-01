@@ -753,7 +753,7 @@ cite{font-size:.82rem;letter-spacing:.115em;color:var(--rust);margin-top:1.45rem
   content:"";
   position:absolute;
   inset:-1.5rem;
-  background:url('/assets/photos/home-slide-hospital.jpeg') center/cover no-repeat;
+  background:url('/assets/photos/home-slide-hospital.jpg') center/cover no-repeat;
   filter:blur(1.5rem) brightness(.48);
   transform:scale(1.06);
   pointer-events:none;
