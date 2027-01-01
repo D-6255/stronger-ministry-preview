@@ -771,19 +771,19 @@ cite{font-size:.82rem;letter-spacing:.115em;color:var(--rust);margin-top:1.45rem
 
 @media(max-width:53.125rem){
   .page-home .hero[data-gallery]{
-    min-height:max(44rem,97svh);
-    padding:calc(var(--header) + clamp(13rem,58vw,28rem) + 1.25rem) 0 1.35rem;
+    min-height:max(100svh,48rem);
+    padding:calc(var(--header) + clamp(3rem,9svh,6rem)) 0 5.75rem;
   }
   .page-home .hero[data-gallery] .backdrop{
-    top:var(--header);
-    bottom:auto;
-    height:clamp(13rem,58vw,28rem);
+    inset:0;
+    height:auto;
   }
-  .page-home .hero[data-gallery] .backdrop:after,
+  .page-home .hero[data-gallery] .backdrop:after{
+    background:linear-gradient(180deg,#0b131b60 0%,#0b131b18 27%,#0b131b44 49%,#0b131bf2 100%);
+  }
   .page-home .hero[data-gallery] .scene:after{display:none}
   .page-home .hero[data-gallery] .scene-home-wreck img,
   .page-home .hero[data-gallery] .scene-home-hospital img,
-  .page-home .hero[data-gallery] .scene-home-speaking img,
   .page-home .hero[data-gallery] .scene-home-collage img{
     width:100%;
     height:100%;
@@ -792,18 +792,29 @@ cite{font-size:.82rem;letter-spacing:.115em;color:var(--rust);margin-top:1.45rem
     bottom:auto;
     left:0;
     transform:none;
+    object-fit:cover;
+    object-position:center;
+  }
+  .page-home .hero[data-gallery] .scene-home-speaking img{
+    width:100%;
+    height:100%;
+    top:0;
+    right:0;
+    bottom:auto;
+    left:0;
+    max-width:none;
+    transform:none;
     object-fit:contain;
     object-position:center;
+  }
+  .page-home .hero[data-gallery] .hero-bottom{
+    position:absolute;
+    left:50%;
+    bottom:1rem;
+    width:min(calc(100% - 2 * var(--edge)),var(--limit));
+    margin:0;
+    transform:translateX(-50%);
   }
 }
 
 .page-story .masthead .scene-wheelchair img{object-position:50% 35%}
-
-@media(max-width:53.125rem){
-  .page-home .hero[data-gallery]:has(.scene-home-speaking.is-current){
-    padding-top:calc(var(--header) + min(105vw,50svh) + 1.25rem);
-  }
-  .page-home .hero[data-gallery]:has(.scene-home-speaking.is-current) .backdrop{
-    height:min(105vw,50svh);
-  }
-}
